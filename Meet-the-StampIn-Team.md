@@ -1,24 +1,24 @@
-#Meet the StampIn Team
+# Meet the StampIn Team
 
-###Name
+### Name
 ####Description
 ####LinkedIn
 ####Github
 ####Email
 
-###Name
+### Name
 ####Description
 ####LinkedIn
 ####Github
 ####Email
 
-###Name
+### Name
 ####Description
 ####LinkedIn
 ####Github
 ####Email
 
-###Name
+### Name
 ####Description
 ####LinkedIn
 ####Github
